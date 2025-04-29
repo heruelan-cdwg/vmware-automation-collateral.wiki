@@ -1,4 +1,6 @@
-CDWG-VMware Aria Operations Solution for VSAN Integration Day 2 Operation Collateral
+VMWARE ARIA OPERATIONS SOLUTION INTEGRATION FOR VSAN DAY 2 OPERATIONS
+
+This is for Configuration Analysis and Drift Management Integration Day 2 Operations on VSAN Collateral for VMware VCF Platform.
 
 ACCESS PROCEDURE
 
