@@ -1,14 +1,14 @@
 ACCESS PROCEDURE
 
-1. Step 1 – Access to Broadcom Portal Account: https://support.broadcom.com/contact-support.html
-2. Step 2 – Access the Download OVA for VMware Aria Operations Manager Appliance.
-3. Step 3 – Access to VCSA with Administrator Privileges
+1. Access to Broadcom Portal Account: https://support.broadcom.com/contact-support.html
+2. Access the Download OVA for VMware Aria Operations Manager Appliance.
+3. Access to VCSA with Administrator Privileges
 
 OPERATIONAL PROCEDURE
 
-Step 1 – Login to vCenter UI Portal
-Step 2 – Select the ESX Cluster for the Deployment
-Step 3 – Select Deploy OVF Template Option
+1. Login to vCenter UI Portal
+2. Select the ESX Cluster for the Deployment
+3. Select Deploy OVF Template Option
 Step 4 – Select the ESX Cluster
 Step 5 – Select the Compute Resource Pool Location (Recommended)
 Step 6 – Select Next Deploy OVF
