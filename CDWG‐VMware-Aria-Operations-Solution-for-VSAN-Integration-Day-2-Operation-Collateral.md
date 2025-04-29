@@ -41,6 +41,7 @@ By using this IS (which includes any device attached to this IS), you consent to
 (Recommendation:  Allow 24-48 Hours for Data Ingestion)
 
 Reference KB Article:
+
 https://techdocs.broadcom.com/us/en/vmware-cis/aria/aria-operations/8-18/vmware-aria-operations-configuration-guide-8-18/using-dashboards.html
 
 Collateral Document:
