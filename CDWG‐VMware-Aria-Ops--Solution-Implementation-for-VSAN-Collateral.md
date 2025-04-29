@@ -1,6 +1,6 @@
 VMWARE ARIA OPERATIONS SOLUTION IMPLEMENTATION DEPLOYMENT FOR VSAN 
 
-This is for Configuration Analysis and Drift Management Integration Collateral for VMware VCF Platform.
+This is for Configuration Analysis and Drift Management Integration VSAN Collateral for VMware VCF Platform.
 
 ACCESS PROCEDURE
 
