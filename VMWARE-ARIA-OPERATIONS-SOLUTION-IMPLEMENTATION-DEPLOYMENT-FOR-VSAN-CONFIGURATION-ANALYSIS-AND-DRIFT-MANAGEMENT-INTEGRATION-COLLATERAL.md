@@ -1,8 +1,8 @@
 ACCESS PROCEDURE
 
-Step 1 – Access to Broadcom Portal Account: https://support.broadcom.com/contact-support.html
-Step 2 – Access the Download OVA for VMware Aria Operations Manager Appliance.
-Step 3 – Access to VCSA with Administrator Privileges
+1. Step 1 – Access to Broadcom Portal Account: https://support.broadcom.com/contact-support.html
+2. Step 2 – Access the Download OVA for VMware Aria Operations Manager Appliance.
+3. Step 3 – Access to VCSA with Administrator Privileges
 
 OPERATIONAL PROCEDURE
 
